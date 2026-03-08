@@ -4,4 +4,4 @@ image-sitemap.xml
 sitemap.xml
 robots.txt
 node_modules
-.env
+config.bat
